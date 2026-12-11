@@ -1,0 +1,6 @@
+- targets:
+    - http://web/index.html
+    - http://web/info.html
+  labels:
+    group: personal
+    service: web
